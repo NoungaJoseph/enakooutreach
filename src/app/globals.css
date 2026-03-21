@@ -1,27 +1,29 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Purple palette */
-  --color-purple-50: #f5f3ff;
-  --color-purple-100: #ede9fe;
-  --color-purple-200: #ddd6fe;
-  --color-purple-300: #c4b5fd;
-  --color-purple-400: #a78bfa;
-  --color-purple-500: #8b5cf6;
-  --color-purple-600: #7c3aed;
-  --color-purple-700: #6d28d9;
-  --color-purple-800: #5b21b6;
-  --color-purple-900: #4c1d95;
+  /* New Primary Brand Color Palette (#0A0F2C - Dark Navy) */
+  --color-purple-50: #f5f4f9;
+  --color-purple-100: #e8e5f2;
+  --color-purple-200: #d5cce4;
+  --color-purple-300: #b8afd1;
+  --color-purple-400: #8e7db5;
+  --color-purple-500: #6b5a99;
+  --color-purple-600: #0A0F2C;
+  --color-purple-700: #080b22;
+  --color-purple-800: #060819;
+  --color-purple-900: #040510;
 
-  /* Teal palette */
-  --color-teal-50: #f0fdfa;
-  --color-teal-100: #ccfbf1;
-  --color-teal-200: #99f6e4;
-  --color-teal-300: #5eead4;
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
-  --color-teal-600: #0d9488;
-  --color-teal-700: #0f766e;
+  /* New Secondary Brand Color Palette (#1B2A49 - Deep Blue) */
+  --color-teal-50: #f3f6fa;
+  --color-teal-100: #e1ebf4;
+  --color-teal-200: #c8dce8;
+  --color-teal-300: #a3c5d8;
+  --color-teal-400: #6b9ec8;
+  --color-teal-500: #457ab8;
+  --color-teal-600: #1B2A49;
+  --color-teal-700: #162238;
+  --color-teal-800: #111a2a;
+  --color-teal-700: #0d1220;
 
   /* Social Colors */
   --color-social-facebook: #1877F2;
@@ -62,7 +64,7 @@ html {
   background: #f1f1f1;
 }
 ::-webkit-scrollbar-thumb {
-  background: #7c3aed;
+  background: #0A0F2C;
   border-radius: 4px;
 }
 

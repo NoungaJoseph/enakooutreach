@@ -20,16 +20,16 @@ export function Navbar() {
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-[#1f2937] text-white text-[12px] py-2 border-b border-gray-700">
+      <div className="bg-[#1f2937] text-white text-[12px] py-2 border-b border-gray-700" style={{ fontFamily: "Calibri, 'Segoe UI', sans-serif" }}>
         <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-2">
-              <Phone className="w-3 h-3 text-teal-400" />
-              +1 (555) 123-4567
+              <Phone className="w-3 h-3 text-teal-600" />
+              (+237) 656968374
             </span>
             <span className="hidden sm:flex items-center gap-2">
-              <Mail className="w-3 h-3 text-teal-400" />
-              contact@donaty.org
+              <Mail className="w-3 h-3 text-teal-600" />
+              enakocompanyltd@gmail.com
             </span>
           </div>
           <div className="flex gap-4 items-center">
@@ -50,16 +50,10 @@ export function Navbar() {
       </div>
 
       {/* Main Navbar */}
-      <header className={`sticky top-0 z-50 bg-white transition-all duration-300 ${scrolled ? "h-16 shadow-md" : "h-24 border-b border-gray-100"}`}>
+      <header className={`sticky top-0 z-50 bg-white transition-all duration-300 ${scrolled ? "h-16 shadow-md" : "h-24 border-b border-gray-100"}`} style={{ fontFamily: "Calibri, 'Segoe UI', sans-serif" }}>
         <div className="container mx-auto flex h-full items-center justify-between px-4 md:px-6">
           <Link href="/" className="flex items-center gap-2 group shrink-0">
-            <div className="relative">
-              <Heart className="h-8 w-8 text-teal-400 fill-teal-400 group-hover:scale-110 transition-all duration-300" />
-              <div className="absolute -top-0.5 -right-0.5 w-3 h-3 bg-purple-600 rounded-full border-2 border-white" />
-            </div>
-            <span className="font-heading font-extrabold text-2xl tracking-tighter text-gray-900 group-hover:text-purple-600 transition-colors">
-              Donaty
-            </span>
+            <img src="/images/outreach logo.png" alt="E-NAKO Logo" className="h-32 w-auto group-hover:scale-110 transition-all duration-300" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-9">
@@ -87,7 +81,7 @@ export function Navbar() {
           </nav>
 
           <div className="flex items-center gap-5">
-            <Link href="/donate" className="hidden sm:inline-flex items-center gap-2 bg-teal-400 hover:bg-teal-500 text-white font-extrabold py-3 px-8 rounded-lg shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all text-[15px]">
+            <Link href="/donate" className="hidden sm:inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-3 px-8 rounded-lg shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all text-[15px]">
               <Heart className="w-4 h-4 fill-white" />
               Donate Now
             </Link>
@@ -102,7 +96,7 @@ export function Navbar() {
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between p-6 border-b border-gray-100">
               <Link href="/" className="flex items-center gap-2.5" onClick={() => setMenuOpen(false)}>
-                <Heart className="h-8 w-8 text-teal-400 fill-teal-400" />
+                <Heart className="h-8 w-8 text-teal-600 fill-teal-600" />
                 <span className="font-heading font-extrabold text-2xl text-gray-900">Donaty</span>
               </Link>
               <button className="p-2 text-gray-700 hover:text-purple-600" onClick={() => setMenuOpen(false)}>
@@ -123,7 +117,7 @@ export function Navbar() {
             </nav>
             
             <div className="p-6 border-t border-gray-100">
-              <Link href="/donate" className="flex items-center justify-center gap-2 bg-teal-400 hover:bg-teal-500 text-white font-extrabold py-4 px-8 rounded-xl shadow-lg transition-all" onClick={() => setMenuOpen(false)}>
+              <Link href="/donate" className="flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-4 px-8 rounded-xl shadow-lg transition-all" onClick={() => setMenuOpen(false)}>
                 <Heart className="w-5 h-5 fill-white" />
                 Donate Now
               </Link>
