@@ -23,7 +23,7 @@ export default function AboutPage() {
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="lg:w-1/2 w-full relative group">
               <div className="rounded-[2.5rem] overflow-hidden shadow-2xl aspect-[4/5] relative">
-                <div className="absolute inset-0 bg-[url('/images/boss.jpeg')] bg-cover bg-center img-bw group-hover:filter-none transition-all duration-1000 group-hover:scale-105" />
+                <img src="/images/boss.jpeg" alt="Organization leader" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-10 -right-10 w-24 h-24 bg-teal-600 rounded-3xl flex items-center justify-center shadow-2xl rotate-12 transition-transform group-hover:rotate-0">
                 <Heart className="w-10 h-10 text-white fill-white" />

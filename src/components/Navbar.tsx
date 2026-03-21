@@ -57,27 +57,27 @@ export function Navbar() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-9">
-            <Link href="/" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Home</Link>
+            <Link href="/" className="text-2xl font-bold text-gray-800 hover:text-purple-600 transition-colors">Home</Link>
             
             <div className="relative group" onMouseEnter={() => setDropdownOpen(true)} onMouseLeave={() => setDropdownOpen(false)}>
-              <button className="flex items-center gap-1.5 text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">
+              <button className="flex items-center gap-1.5 text-2xl font-bold text-gray-800 hover:text-purple-600 transition-colors">
                 Who we are
                 <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${dropdownOpen ? "rotate-180" : ""}`} />
               </button>
               
               <div className={`absolute top-full -left-4 w-52 bg-white shadow-xl rounded-xl border border-gray-100 overflow-hidden transition-all duration-300 origin-top ${dropdownOpen ? "opacity-100 scale-y-100 visible" : "opacity-0 scale-y-95 invisible"}`}>
                 <div className="p-2 space-y-1">
-                  <Link href="/about" className="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">About Us</Link>
-                  <Link href="/about#mission" className="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Mission</Link>
-                  <Link href="/about#team" className="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Team</Link>
-                  <Link href="/about#history" className="block px-4 py-2.5 text-[13px] font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Story</Link>
+                  <Link href="/about" className="block px-4 py-2.5 text-lg font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">About Us</Link>
+                  <Link href="/about#mission" className="block px-4 py-2.5 text-lg font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Mission</Link>
+                  <Link href="/about#team" className="block px-4 py-2.5 text-lg font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Team</Link>
+                  <Link href="/about#history" className="block px-4 py-2.5 text-lg font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-600 rounded-lg transition-colors">Our Story</Link>
                 </div>
               </div>
             </div>
 
-            <Link href="/campaigns" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Our Campaign</Link>
-            <Link href="/news" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">News</Link>
-            <Link href="/contact" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Contact Us</Link>
+            <Link href="/campaigns" className="text-2xl font-bold text-gray-800 hover:text-purple-600 transition-colors">Our Campaign</Link>
+            <Link href="/news" className="text-2xl font-bold text-gray-800 hover:text-purple-600 transition-colors">News</Link>
+            <Link href="/contact" className="text-2xl font-bold text-gray-800 hover:text-purple-600 transition-colors">Contact Us</Link>
           </nav>
 
           <div className="flex items-center gap-5">
