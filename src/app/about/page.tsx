@@ -23,7 +23,7 @@ export default function AboutPage() {
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="lg:w-1/2 w-full relative group">
               <div className="rounded-[2.5rem] overflow-hidden shadow-2xl aspect-[4/5] relative">
-                <div className="absolute inset-0 bg-[url('/images/9-year-old Namunyak knows the answer! At the Ntimigom School in Kilgoris, Kenya.jpg')] bg-cover bg-center img-bw group-hover:filter-none transition-all duration-1000 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-[url('/images/boss.jpg')] bg-cover bg-center img-bw group-hover:filter-none transition-all duration-1000 group-hover:scale-105" />
               </div>
               <div className="absolute -bottom-10 -right-10 w-24 h-24 bg-teal-600 rounded-3xl flex items-center justify-center shadow-2xl rotate-12 transition-transform group-hover:rotate-0">
                 <Heart className="w-10 h-10 text-white fill-white" />
@@ -34,7 +34,7 @@ export default function AboutPage() {
                 <span className="text-purple-600 font-extrabold text-[13px] uppercase tracking-[0.3em] block">Our Story</span>
                 <h2 className="font-heading text-4xl md:text-5xl font-extrabold text-gray-900 leading-[1.1] tracking-tighter">Founded With a Simple Mission: <span className="text-teal-600">Help People</span></h2>
                 <p className="text-gray-500 text-lg font-medium leading-relaxed">
-                  What started as a small community initiative in 2010 has grown into a global movement spanning 24 countries. Over the past decade, we have empowered millions through education, nutrition, and sustainable development.
+                  Founded in January 2026, E-NAKO Outreach is a newly established community-focused organization with a powerful mission to create sustainable impact in Cameroon and beyond. Though young, our organization is driven by experienced leaders and passionate volunteers dedicated to making immediate and lasting change in the lives of underserved communities.
                 </p>
                 <p className="text-gray-500 text-base leading-relaxed">
                   We believe that every person deserves the opportunity to reach their full potential. Our approach combines immediate humanitarian relief with long-term systemic change, ensuring that our impact is both profound and permanent.

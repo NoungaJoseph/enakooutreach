@@ -48,18 +48,18 @@ function CampaignCard({ image, category, title, description, raised, goal, slug 
 function ArticleCard({ image, tag, title, date, slug }: { image: string; tag: string; title: string; date: string; slug: string }) {
   return (
     <div className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 border border-gray-100">
-      <Link href={`/news/${slug}`} target="_blank" rel="noopener noreferrer" className="relative h-56 overflow-hidden block">
+      <Link href={`/news/${slug}`} className="relative h-56 overflow-hidden block">
         <div className="absolute inset-0 bg-cover bg-center img-bw group-hover:filter-none transition-all duration-700 transform group-hover:scale-110" style={{ backgroundImage: `url('${image}')` }} />
         <span className="absolute top-4 left-4 bg-teal-600 text-white text-[10px] font-extrabold px-3 py-1.5 rounded-md uppercase tracking-widest shadow-lg">{tag}</span>
       </Link>
       <div className="p-7 space-y-4">
         <h4 className="text-xs font-extrabold text-purple-600 uppercase tracking-widest">{date}</h4>
-        <Link href={`/news/${slug}`} target="_blank" rel="noopener noreferrer" className="block">
+        <Link href={`/news/${slug}`} className="block">
           <h3 className="font-heading font-extrabold text-lg text-gray-900 group-hover:text-teal-500 transition-colors leading-tight cursor-pointer">
             {title}
           </h3>
         </Link>
-        <Link href={`/news/${slug}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-extrabold text-gray-900 hover:text-purple-600 transition-all group/link">
+        <Link href={`/news/${slug}`} className="inline-flex items-center gap-2 text-sm font-extrabold text-gray-900 hover:text-purple-600 transition-all group/link">
           Read More <ArrowRight className="w-4 h-4 transition-transform group-hover/link:translate-x-1" />
         </Link>
       </div>
@@ -113,7 +113,7 @@ export default function Home() {
       image: "/images/review3.jpg",
       name: "Darlene Robertson",
       role: "Campaign Volunteer",
-      quote: "Donaty has changed our community forever. Their educational programs gave my children a chance they never had before, and the impact is visible in every corner."
+      quote: "E-NAKO has changed our community forever. Their educational programs gave my children a chance they never had before, and the impact is visible in every corner."
     },
     {
       image: "/images/testimonial-2-african.jpg",
@@ -125,7 +125,7 @@ export default function Home() {
       image: "/images/testimonial-3-african.jpg",
       name: "Cameron Williamson",
       role: "Donation Partner",
-      quote: "I've been donating to Donaty for five years now. Seeing the progress of the school projects we started together is the most rewarding experience of my life."
+      quote: "I've been supporting E-NAKO for over a year now. Seeing the progress of the school projects we started together is the most rewarding experience of my life."
     }
   ];
 

@@ -15,7 +15,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Donaty | Charity & NGO Organization",
+  title: "E-NAKO OUTREACH | Charity & NGO Organization",
   description:
     "Let's help and make people smile by giving of yours. Non-profit charity organization.",
 };

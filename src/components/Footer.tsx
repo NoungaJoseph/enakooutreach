@@ -129,7 +129,7 @@ export function Footer() {
       <div className="bg-[#3B3E45] py-6">
         <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm font-bold text-gray-200">
-            Donaty Cameroon &copy; {new Date().getFullYear()} All Rights Reserved.
+            E-NAKO OUTREACH &copy; {new Date().getFullYear()} All Rights Reserved.
           </p>
           <div className="flex gap-8">
             <Link href="/privacy" className="text-xs font-bold text-gray-200 hover:text-white transition-colors uppercase tracking-widest">Privacy Policy</Link>

@@ -25,8 +25,8 @@ export default function NewsPage() {
             {/* Articles List */}
             <div className="lg:w-2/3 space-y-16">
               {newsArticles.map((item, i) => (
-                <article key={i} className="group flex flex-col md:flex-row gap-8 items-start border-b border-gray-100 pb-16 last:border-0">
-                  <div className="md:w-5/12 relative aspect-[4/3] rounded-3xl overflow-hidden shadow-xl shrink-0 group">
+                <article key={i} className="group flex flex-col gap-8 items-start border-b border-gray-100 pb-16 last:border-0">
+                  <div className="w-full relative aspect-[4/3] rounded-3xl overflow-hidden shadow-xl shrink-0 group">
                     <div className="absolute inset-0 bg-cover bg-center img-bw group-hover:filter-none transition-all duration-700 transform group-hover:scale-110" style={{ backgroundImage: `url('${item.image}')` }} />
                     <span className="absolute top-4 left-4 bg-purple-600 text-white text-[10px] font-extrabold px-3 py-1.5 rounded-lg uppercase tracking-widest shadow-lg">{item.tag}</span>
                   </div>
@@ -35,7 +35,7 @@ export default function NewsPage() {
                       <span className="flex items-center gap-1.5"><Calendar className="w-3.5 h-3.5 text-teal-600" /> {item.date}</span>
                       <span className="flex items-center gap-1.5"><User className="w-3.5 h-3.5 text-teal-600" /> {item.author}</span>
                     </div>
-                    <Link href={`/news/${item.slug}`} target="_blank" rel="noopener noreferrer" className="block">
+                    <Link href={`/news/${item.slug}`} className="block">
                       <h2 className="font-heading text-2xl md:text-3xl font-extrabold text-gray-900 group-hover:text-purple-600 transition-colors leading-tight tracking-tight cursor-pointer">
                         {item.title}
                       </h2>

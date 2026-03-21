@@ -96,8 +96,8 @@ export function Navbar() {
           <div className="flex flex-col h-full">
             <div className="flex items-center justify-between p-6 border-b border-gray-100">
               <Link href="/" className="flex items-center gap-2.5" onClick={() => setMenuOpen(false)}>
-                <Heart className="h-8 w-8 text-teal-600 fill-teal-600" />
-                <span className="font-heading font-extrabold text-2xl text-gray-900">Donaty</span>
+                <img src="/images/outreach logo.png" alt="E-NAKO Logo" className="h-12 w-auto" />
+                <span className="font-heading font-extrabold text-xl text-gray-900">E-NAKO</span>
               </Link>
               <button className="p-2 text-gray-700 hover:text-purple-600" onClick={() => setMenuOpen(false)}>
                 <X className="w-8 h-8" />
