@@ -1,31 +1,26 @@
-"use client";
-
 import Link from "next/link";
 import { ArrowLeft, Share2, Calendar, User } from "lucide-react";
 import { newsArticles } from "@/lib/data";
-import { useParams } from "next/navigation";
+import { notFound } from "next/navigation";
 
-export default function NewsDetailPage() {
-  const params = useParams();
-  const slug = params.slug as string;
-  
-  const article = newsArticles.find((a) => a.slug === slug);
+export async function generateStaticParams() {
+  return newsArticles.map((article) => ({
+    slug: article.slug,
+  }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }) {
+  const article = newsArticles.find((a) => a.slug === params.slug);
+  return {
+    title: article?.title || "Article Not Found",
+  };
+}
+
+export default function NewsDetailPage({ params }: { params: { slug: string } }) {
+  const article = newsArticles.find((a) => a.slug === params.slug);
 
   if (!article) {
-    return (
-      <div className="flex flex-col w-full bg-white min-h-screen justify-center items-center">
-        <div className="text-center space-y-6">
-          <h1 className="text-4xl font-extrabold text-gray-900">Article Not Found</h1>
-          <p className="text-gray-500 text-lg">Sorry, we couldn't find the article you're looking for.</p>
-          <Link
-            href="/news"
-            className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-4 px-8 rounded-lg transition-all"
-          >
-            <ArrowLeft className="w-5 h-5" /> Back to News
-          </Link>
-        </div>
-      </div>
-    );
+    notFound();
   }
 
   return (

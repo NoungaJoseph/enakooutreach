@@ -3,7 +3,7 @@ import { Heart, MapPin, Phone, Mail, ArrowRight, Facebook, Twitter, Instagram, M
 
 export function Footer() {
   return (
-    <footer className="bg-[#3B3E45] text-white">
+    <footer className="bg-[#1B2A49] text-white">
       <div className="border-t border-gray-700 py-20 lg:py-28">
         <div className="container mx-auto px-4 md:px-6 grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           

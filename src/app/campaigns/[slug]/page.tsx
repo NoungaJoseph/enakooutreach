@@ -1,31 +1,26 @@
-"use client";
-
 import Link from "next/link";
 import { ArrowLeft, Heart, Share2, Calendar } from "lucide-react";
 import { campaigns } from "@/lib/data";
-import { useParams } from "next/navigation";
+import { notFound } from "next/navigation";
 
-export default function CampaignDetailPage() {
-  const params = useParams();
-  const slug = params.slug as string;
-  
-  const campaign = campaigns.find((c) => c.slug === slug);
+export async function generateStaticParams() {
+  return campaigns.map((campaign) => ({
+    slug: campaign.slug,
+  }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }) {
+  const campaign = campaigns.find((c) => c.slug === params.slug);
+  return {
+    title: campaign?.title || "Campaign Not Found",
+  };
+}
+
+export default function CampaignDetailPage({ params }: { params: { slug: string } }) {
+  const campaign = campaigns.find((c) => c.slug === params.slug);
 
   if (!campaign) {
-    return (
-      <div className="flex flex-col w-full bg-white min-h-screen justify-center items-center">
-        <div className="text-center space-y-6">
-          <h1 className="text-4xl font-extrabold text-gray-900">Campaign Not Found</h1>
-          <p className="text-gray-500 text-lg">Sorry, we couldn't find the campaign you're looking for.</p>
-          <Link
-            href="/campaigns"
-            className="inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-4 px-8 rounded-lg transition-all"
-          >
-            <ArrowLeft className="w-5 h-5" /> Back to Campaigns
-          </Link>
-        </div>
-      </div>
-    );
+    notFound();
   }
 
   return (

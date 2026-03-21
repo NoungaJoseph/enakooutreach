@@ -173,7 +173,7 @@ export default function Home() {
             <div className="container mx-auto px-4 md:px-6 relative z-20 h-full flex flex-col justify-center">
               <div className="max-w-3xl space-y-8">
                 <div className={`transition-all duration-1000 delay-300 transform ${i === heroIndex ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"}`}>
-                  <span className="inline-block py-1.5 px-4 bg-teal-600 text-white font-extrabold text-[12px] uppercase tracking-[0.3em] rounded-md mb-6">
+                  <span className="hidden md:inline-block py-1.5 px-4 bg-teal-600 text-white font-extrabold text-[12px] uppercase tracking-[0.3em] rounded-md mb-6">
                     Join The Movement
                   </span>
                   <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-extrabold leading-[1.1] text-white tracking-tighter shadow-2xl">
@@ -188,12 +188,12 @@ export default function Home() {
                   {slide.desc}
                 </p>
                 <div className={`flex flex-col sm:flex-row gap-5 transition-all duration-1000 delay-700 transform ${i === heroIndex ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"}`}>
-                  <Link href="/donate" className="group inline-flex items-center justify-center gap-3 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-5 px-10 rounded-lg transition-all shadow-xl hover:-translate-y-1 active:scale-95 text-lg">
-                    <Heart className="w-5 h-5 fill-white group-hover:scale-125 transition-transform" /> 
+                  <Link href="/donate" className="group inline-flex items-center justify-center gap-3 bg-teal-600 hover:bg-teal-700 text-white font-extrabold py-3 px-6 md:py-5 md:px-10 rounded-lg transition-all shadow-xl hover:-translate-y-1 active:scale-95 text-base md:text-lg">
+                    <Heart className="w-4 h-4 md:w-5 md:h-5 fill-white group-hover:scale-125 transition-transform" /> 
                     Donate Now
                   </Link>
-                  <Link href="/about" className="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-extrabold py-5 px-10 rounded-lg border border-white/30 transition-all hover:-translate-y-1 active:scale-95 text-lg">
-                    See Campaigns <ChevronRight className="w-5 h-5" />
+                  <Link href="/about" className="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-extrabold py-3 px-6 md:py-5 md:px-10 rounded-lg border border-white/30 transition-all hover:-translate-y-1 active:scale-95 text-base md:text-lg">
+                    See Campaigns <ChevronRight className="w-4 h-4 md:w-5 md:h-5" />
                   </Link>
                 </div>
               </div>
@@ -201,7 +201,7 @@ export default function Home() {
           </div>
         ))}
         {/* Slider Indicators */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-30 flex gap-4">
+        <div className="hidden md:flex absolute bottom-10 left-1/2 -translate-x-1/2 z-30 gap-4">
           {heroSlides.map((_, i) => (
             <button 
               key={i} 
