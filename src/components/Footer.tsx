@@ -9,7 +9,7 @@ export function Footer() {
           
           <div className="space-y-8">
             <Link href="/" className="flex items-center gap-2.5 group">
-              <img src="/images/outreach logo.png" alt="E-NAKO Logo" className="h-10 w-auto group-hover:scale-110 transition-transform" />
+              <img src="/images/outreach logo.png" alt="E-NAKO Logo" className="h-32 w-auto group-hover:scale-110 transition-transform" />
             </Link>
             <p className="text-gray-200 text-[15px] leading-relaxed font-medium">
               E-NAKO Outreach is a community-focused charity supporting local projects in Cameroon: clean water, education, scholarships, and teacher support.
@@ -40,19 +40,19 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/about" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Who We Are
                 </Link>
               </li>
               <li>
-                <Link href="/campaigns" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/campaigns" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Our Campaigns
                 </Link>
               </li>
               <li>
-                <Link href="/news" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/news" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Latest News
                 </Link>
@@ -64,25 +64,25 @@ export function Footer() {
             <h4 className="font-heading font-extrabold text-xl text-white tracking-tight">Support Us</h4>
             <ul className="space-y-4">
               <li>
-                <Link href="/donate" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/donate" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Make a Donation
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/contact" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Become a Volunteer
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/contact" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Help Education
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-gray-500 hover:text-purple-600 font-bold text-sm flex items-center gap-3 group transition-all">
+                <Link href="/about" className="text-white hover:text-white font-bold text-sm flex items-center gap-3 group transition-all">
                   <ArrowRight className="w-4 h-4 text-teal-600 group-hover:translate-x-1 transition-transform" /> 
                   Our Partnerships
                 </Link>
