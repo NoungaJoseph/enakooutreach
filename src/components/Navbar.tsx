@@ -57,10 +57,10 @@ export function Navbar() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-9">
-            <Link href="/" className="text-[14px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Home</Link>
+            <Link href="/" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Home</Link>
             
             <div className="relative group" onMouseEnter={() => setDropdownOpen(true)} onMouseLeave={() => setDropdownOpen(false)}>
-              <button className="flex items-center gap-1.5 text-[14px] font-bold text-gray-800 hover:text-purple-600 transition-colors">
+              <button className="flex items-center gap-1.5 text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">
                 Who we are
                 <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${dropdownOpen ? "rotate-180" : ""}`} />
               </button>
@@ -75,9 +75,9 @@ export function Navbar() {
               </div>
             </div>
 
-            <Link href="/campaigns" className="text-[14px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Our Campaign</Link>
-            <Link href="/news" className="text-[14px] font-bold text-gray-800 hover:text-purple-600 transition-colors">News</Link>
-            <Link href="/contact" className="text-[14px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Contact Us</Link>
+            <Link href="/campaigns" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Our Campaign</Link>
+            <Link href="/news" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">News</Link>
+            <Link href="/contact" className="text-[16px] font-bold text-gray-800 hover:text-purple-600 transition-colors">Contact Us</Link>
           </nav>
 
           <div className="flex items-center gap-5">
